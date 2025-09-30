@@ -19,6 +19,22 @@
 *.exe
 *.out
 *.app
+voronoi_diagram
+
+# Build directories
+build/
+bin/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Assets that might be copied
+assets/font.ttf
+*.app
 
 # Debug files
 *.dSYM/
